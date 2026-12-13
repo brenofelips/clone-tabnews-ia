@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "prepare": "husky"
   },
   "dependencies": {
     "next": "16.5.1",
@@ -20,6 +21,12 @@
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.1",
     "eslint-config-prettier": "10.2.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.7.0",
     "prettier": "3.10.2"
+  },
+  "lint-staged": {
+    "*": "prettier --check --ignore-unknown",
+    "*.{js,jsx,mjs,cjs}": "eslint"
   }
 }

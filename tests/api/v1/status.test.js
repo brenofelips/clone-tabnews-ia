@@ -46,7 +46,3 @@ test("GET /api/v1/status conta as conexões abertas no banco", async () => {
     clients.forEach((client) => client.release());
   }
 });
-
-test("GET /api/v1/status responde", async () => {
-  await fetch(statusUrl);
-});

@@ -18,6 +18,7 @@ Contexto e diretrizes do projeto para agentes de IA.
 - `npm run dev`: Inicia o servidor local de desenvolvimento.
 - `npm run build`: Executa o build de produção do Next.js.
 - `npm run start`: Inicia o servidor em modo de produção.
+- `npm test`: Faz o build, sobe o servidor de produção, executa os testes com o Vitest e desliga o servidor.
 - `npm run lint`: Analisa o código com o ESLint.
 - `npm run format`: Formata os arquivos com o Prettier.
 - `npm run format:check`: Verifica a formatação sem alterar os arquivos.

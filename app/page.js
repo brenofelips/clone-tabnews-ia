@@ -36,7 +36,7 @@ export default function Home() {
       <Confetti />
       <section className="card">
         <span className="badge">TabNews</span>
-        <h1 className="title">Em Obras</h1>
+        <h1 className="title">Em Construção</h1>
         <p className="description">
           Estamos neste exato momento reconstruindo o TabNews, um lugar na internet para quem trabalha com tecnologia e
           precisa consumir conteúdos com valor concreto
